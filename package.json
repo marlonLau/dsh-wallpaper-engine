@@ -1,6 +1,6 @@
 {
   "name": "@marlonlau/dsh-wallpaper-engine",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "One-click DSH background switcher backed by local Wallpaper Engine images/videos (WE Web API first, Steam workshop/myprojects directory scan fallback)",
   "homepage": "https://github.com/marlonLau/dsh-wallpaper-engine#readme",
   "bugs": {
@@ -30,7 +30,7 @@
     "README.md"
   ],
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test/macos-window-drag.test.mjs"
   },
   "dsh": {
     "bundle": {
